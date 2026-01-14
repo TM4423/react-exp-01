@@ -1,5 +1,5 @@
-import CalendarItem from "../../components/CalendarItem";
-import News from "../../components/News";
+import CalendarItem from "src/components/CalendarItem";
+import News from "src/components/News";
 import Header from "../../layout/Header";
 import SideBar from "../../layout/SideBar";
 import styles from "./style.module.scss";
